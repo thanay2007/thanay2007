@@ -46,10 +46,10 @@ I'm an AI undergrad at **SVNIT** and a full-stack developer. I build tools for e
   </tr>
 </table>
 
-## A year on GitHub
+## Comet trail
 
 <p>
-  <img src="assets/contributions.svg" width="100%" alt="Thanay’s GitHub contribution calendar for the past year. Each tile represents a day. Brighter tiles indicate more contributions.">
+  <img src="assets/contributions.svg" width="100%" alt="A comet travels across a contribution-style grid, lighting up the name THANAY.">
 </p>
 
 ## Toolkit
