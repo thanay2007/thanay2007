@@ -42,14 +42,14 @@
     <path id="d" fill-rule="evenodd" d="M0 0h29c22 0 34 11 34 32v11c0 21-12 32-34 32H0Zm16 14v47h13c12 0 18-6 18-19v-9c0-13-6-19-18-19Z"/>
   </defs>
   <style>
-    .sweep { opacity: 0; }
+    .sweep { transform: rotate(-98deg); opacity: .9; }
     .spark { opacity: .38; }
     @media (prefers-reduced-motion: no-preference) {
       .sculpture {
         transform-origin: 671px 168px;
         animation: settle .85s cubic-bezier(.23, 1, .32, 1) both;
       }
-      .sweep { animation: orbit 4.2s cubic-bezier(.23, 1, .32, 1) .15s both; }
+      .sweep { animation: orbit 12s linear infinite; }
       .spark { animation: resolve .55s ease 3.2s 2 alternate backwards; }
     }
     @keyframes settle {
@@ -57,10 +57,8 @@
       to { transform: translate(0, 0) scale(1); opacity: 1; }
     }
     @keyframes orbit {
-      0% { transform: rotate(-98deg); opacity: 0; }
-      8% { opacity: 1; }
-      85% { opacity: .92; }
-      100% { transform: rotate(262deg); opacity: 0; }
+      from { transform: rotate(-98deg); }
+      to { transform: rotate(262deg); }
     }
     @keyframes resolve {
       from { opacity: .38; }

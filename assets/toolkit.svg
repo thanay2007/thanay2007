@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="176" viewBox="0 0 900 176" role="img" aria-labelledby="title">
+  <title id="title">Interfaces with TypeScript, React, and Next.js. 3D and motion with Three.js, GSAP, and Lenis. Inference and data with Python, FastAPI, ONNX Runtime, and SQLite.</title>
+  <defs>
+    <linearGradient id="base" x2="1" y2=".6">
+      <stop stop-color="#170f2a"/>
+      <stop offset="1" stop-color="#2a1c43"/>
+    </linearGradient>
+    <linearGradient id="trace">
+      <stop stop-color="#f5b8ff" stop-opacity="0"/>
+      <stop offset=".63" stop-color="#edbcff"/>
+      <stop offset="1" stop-color="#ffbeab"/>
+    </linearGradient>
+    <clipPath id="rail">
+      <rect x="25" y="153" width="848" height="15"/>
+    </clipPath>
+  </defs>
+  <style>
+    .trace { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .trace { animation: flow 7.5s linear infinite; }
+    }
+    @keyframes flow {
+      0%, 36% { opacity: .8; transform: translateX(-110px); }
+      90%, 100% { opacity: .8; transform: translateX(862px); }
+    }
+  </style>
+  <rect x=".5" y=".5" width="899" height="175" rx="13" fill="url(#base)" stroke="#9d81ca" stroke-opacity=".62"/>
+  <path d="M298 25v111m296-111v111M26 160h847" fill="none" stroke="#876aa7" stroke-opacity=".56"/>
+  <g fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m38 35-10 8 10 8m14-16 10 8-10 8m-4-21-7 26" stroke="#c6a5ff"/>
+    <g transform="translate(343 43) rotate(-27)" stroke="#edb7f3">
+      <ellipse rx="17" ry="8"/>
+      <circle cx="12" cy="-5" r="3" fill="#edb7f3"/>
+      <path d="M0-14v28" stroke-opacity=".6"/>
+    </g>
+    <path d="M622 45h7l5-11 7 20 7-14 5 5h9" stroke="#ffbfab"/>
+  </g>
+  <g fill="#fcf1ff" font-family="Arial, sans-serif" font-size="26" font-weight="700">
+    <text x="27" y="85">Interfaces</text>
+    <text x="324" y="85">3D &amp; motion</text>
+    <text x="621" y="85">Inference &amp; data</text>
+  </g>
+  <g fill="#ddcce9" font-family="Arial, sans-serif" font-size="20">
+    <text x="28" y="117">TypeScript · React</text>
+    <text x="28" y="140">Next.js</text>
+    <text x="325" y="117">Three.js · GSAP</text>
+    <text x="325" y="140">Lenis</text>
+    <text x="622" y="117">Python · FastAPI</text>
+    <text x="622" y="140">ONNX Runtime · SQLite</text>
+  </g>
+  <g clip-path="url(#rail)">
+    <g class="trace">
+      <rect x="27" y="159" width="105" height="2" rx="1" fill="url(#trace)"/>
+      <circle cx="131" cy="160" r="3.5" fill="#ffcfbd"/>
+    </g>
+  </g>
+</svg>
