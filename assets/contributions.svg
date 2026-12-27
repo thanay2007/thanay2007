@@ -144,7 +144,7 @@
     .afterglow { opacity: .56; }
     .comet {
       opacity: 0;
-      offset-path: path('M-75 149 C-8.31 149 33.81 64.5 100.5 64.5 C138.50 64.5 162.50 124.5 200.5 124.5 C253.70 124.5 287.30 84.5 340.5 84.5 C393.70 84.5 427.30 124.5 480.5 124.5 C533.70 124.5 567.30 64.5 620.5 64.5 C688.90 64.5 732.10 124.5 800.5 124.5 C867.19 124.5 909.31 61 976 61');
+      offset-path: path('M-75 149 C-8.31 149 33.81 64.5 100.5 64.5 C138.50 64.5 162.50 124.5 200.5 124.5 C253.70 124.5 287.30 84.5 340.5 84.5 C393.70 84.5 427.30 144.5 480.5 144.5 C533.70 144.5 567.30 64.5 620.5 64.5 C688.90 64.5 732.10 124.5 800.5 124.5 C867.19 124.5 909.31 61 976 61');
       offset-rotate: auto;
       offset-anchor: 0 0;
     }
@@ -178,14 +178,14 @@
     <use href="#letter-5"/>
     </g>
     <g fill="url(#light)" stroke="#ffe4ed" stroke-opacity=".38" stroke-width=".55">
-    <use class="afterglow" href="#letter-0" style="--arrival:1.213s"/>
-    <use class="afterglow" href="#letter-1" style="--arrival:2.089s"/>
-    <use class="afterglow" href="#letter-2" style="--arrival:3.164s"/>
-    <use class="afterglow" href="#letter-3" style="--arrival:4.239s"/>
-    <use class="afterglow" href="#letter-4" style="--arrival:5.372s"/>
-    <use class="afterglow" href="#letter-5" style="--arrival:6.776s"/>
+    <use class="afterglow" href="#letter-0" style="--arrival:1.191s"/>
+    <use class="afterglow" href="#letter-1" style="--arrival:2.052s"/>
+    <use class="afterglow" href="#letter-2" style="--arrival:3.110s"/>
+    <use class="afterglow" href="#letter-3" style="--arrival:4.226s"/>
+    <use class="afterglow" href="#letter-4" style="--arrival:5.416s"/>
+    <use class="afterglow" href="#letter-5" style="--arrival:6.798s"/>
     </g>
-    <path d="M-75 149 C-8.31 149 33.81 64.5 100.5 64.5 C138.50 64.5 162.50 124.5 200.5 124.5 C253.70 124.5 287.30 84.5 340.5 84.5 C393.70 84.5 427.30 124.5 480.5 124.5 C533.70 124.5 567.30 64.5 620.5 64.5 C688.90 64.5 732.10 124.5 800.5 124.5 C867.19 124.5 909.31 61 976 61" fill="none" stroke="#f4c0ff" stroke-opacity=".17" stroke-width="1.2" stroke-dasharray="1 6" stroke-linecap="round"/>
+    <path d="M-75 149 C-8.31 149 33.81 64.5 100.5 64.5 C138.50 64.5 162.50 124.5 200.5 124.5 C253.70 124.5 287.30 84.5 340.5 84.5 C393.70 84.5 427.30 144.5 480.5 144.5 C533.70 144.5 567.30 64.5 620.5 64.5 C688.90 64.5 732.10 124.5 800.5 124.5 C867.19 124.5 909.31 61 976 61" fill="none" stroke="#f4c0ff" stroke-opacity=".17" stroke-width="1.2" stroke-dasharray="1 6" stroke-linecap="round"/>
     <g class="comet">
       <path d="M-109 3Q-70 1-39-5Q-15-9 1 0Q-20 7-45 4Z" fill="url(#tail)"/>
       <path d="M-78 3Q-40-2 0 0" fill="none" stroke="url(#tail)" stroke-width="1.5"/>
